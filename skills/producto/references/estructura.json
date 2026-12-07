@@ -1,0 +1,446 @@
+{
+  "_que_es": "La estructura fija de todo producto: los 8 módulos del curso, sus conceptos y cómo se encadenan. Cada módulo es una carpeta (carpeta) y cada concepto un archivo (archivo, numerado por orden dentro del módulo). niveles ordena los conceptos de arriba hacia abajo: cada nivel sale del anterior. La usan scripts/crear-producto.js y scripts/mapa-producto.js.",
+  "modulos": [
+    {
+      "id": "m1",
+      "nombre": "M1 · Actores",
+      "pregunta": "¿Quiénes están en juego?",
+      "entrega": "Actores y riesgos",
+      "niveles": [
+        [
+          {
+            "id": "linea",
+            "nombre": "Producto en una línea",
+            "def": "Qué es, para quién y qué cambia, en una oración.",
+            "archivo": "01-producto-en-una-linea.md"
+          }
+        ],
+        [
+          {
+            "id": "actores",
+            "nombre": "Actores",
+            "def": "Quién paga, decide, usa, recibe y quién puede bloquear (terceros).",
+            "archivo": "02-actores.md"
+          },
+          {
+            "id": "mendelow",
+            "nombre": "Poder × interés",
+            "def": "Matriz de Mendelow: a quién gestionar de cerca, a quién informar.",
+            "archivo": "03-poder-interes.md"
+          }
+        ],
+        [
+          {
+            "id": "riesgos",
+            "nombre": "Riesgos de entrada",
+            "def": "De valor, negocio, técnicos y de reputación, escritos como algo medible.",
+            "archivo": "04-riesgos.md"
+          }
+        ]
+      ],
+      "carpeta": "M1-Actores"
+    },
+    {
+      "id": "m2",
+      "nombre": "M2 · Problema",
+      "pregunta": "¿Qué problema vale resolver?",
+      "entrega": "Problema raíz",
+      "niveles": [
+        [
+          {
+            "id": "pedido",
+            "nombre": "Pedido = solución",
+            "def": "Lo que pide el cliente casi siempre es una solución: separarlo del problema.",
+            "archivo": "01-pedido-solucion.md"
+          }
+        ],
+        [
+          {
+            "id": "porques",
+            "nombre": "5 porqués",
+            "def": "Preguntar por qué hasta llegar a la causa raíz.",
+            "archivo": "02-5-porques.md"
+          }
+        ],
+        [
+          {
+            "id": "raiz",
+            "nombre": "Problema raíz",
+            "def": "El problema de fondo. Lo confirma el cliente, no el equipo.",
+            "archivo": "03-problema-raiz.md"
+          }
+        ],
+        [
+          {
+            "id": "jtbd",
+            "nombre": "JTBD",
+            "def": "Cuando [situación], quiero [acción], para [resultado]. Funcional, emocional y social.",
+            "archivo": "04-jtbd.md"
+          },
+          {
+            "id": "exito",
+            "nombre": "Criterio de éxito",
+            "def": "Cómo mide el usuario que se resolvió, en números. Semilla de la North Star.",
+            "archivo": "05-criterio-exito.md"
+          }
+        ],
+        [
+          {
+            "id": "alternativas",
+            "nombre": "Alternativas",
+            "def": "Competencia directa, indirecta y sustitutos. 'No hacer nada' suele ganar.",
+            "archivo": "06-alternativas.md"
+          },
+          {
+            "id": "pvd",
+            "nombre": "Propuesta de valor",
+            "def": "Por qué esto y no la alternativa, para este usuario.",
+            "archivo": "07-propuesta-valor.md"
+          }
+        ]
+      ],
+      "carpeta": "M2-Problema",
+      "extras": [
+        "entrevistas"
+      ]
+    },
+    {
+      "id": "m3",
+      "nombre": "M3 · Validación",
+      "pregunta": "¿Es real? ¿Lo resolvemos?",
+      "entrega": "Veredicto",
+      "niveles": [
+        [
+          {
+            "id": "outcome",
+            "nombre": "Outcome",
+            "def": "El cambio de comportamiento que buscamos, con un número. No es lo que construimos (output).",
+            "archivo": "01-outcome.md"
+          }
+        ],
+        [
+          {
+            "id": "hipotesis",
+            "nombre": "Hipótesis de valor",
+            "def": "Creemos que [segmento] tiene [problema]; si ofrecemos [solución], veremos [resultado].",
+            "archivo": "02-hipotesis.md"
+          },
+          {
+            "id": "supuesto",
+            "nombre": "Supuesto más riesgoso",
+            "def": "El que, si es falso, hace caer todo. Se prueba primero.",
+            "archivo": "03-supuesto-riesgoso.md"
+          }
+        ],
+        [
+          {
+            "id": "umbral",
+            "nombre": "Umbral (antes de mirar)",
+            "def": "La línea en la arena: con qué número seguimos, probamos a mano o pivotamos.",
+            "archivo": "04-umbral.md"
+          }
+        ],
+        [
+          {
+            "id": "experimento",
+            "nombre": "Experimento o datos",
+            "def": "Lo más barato que responde: datos que ya existen, concierge, prototipo, MVP.",
+            "archivo": "05-experimento.md"
+          }
+        ],
+        [
+          {
+            "id": "veredicto",
+            "nombre": "Veredicto",
+            "def": "Seguir, pivotar o abandonar. No construir también es un resultado.",
+            "archivo": "06-veredicto.md"
+          }
+        ]
+      ],
+      "carpeta": "M3-Validacion"
+    },
+    {
+      "id": "m4",
+      "nombre": "M4 · Estrategia",
+      "pregunta": "¿Adónde vamos y cómo medimos?",
+      "entrega": "La vara para medir",
+      "niveles": [
+        [
+          {
+            "id": "vision",
+            "nombre": "Visión",
+            "def": "Adónde vamos en 2 o 3 años: el usuario y el cambio, en una línea.",
+            "archivo": "01-vision.md"
+          }
+        ],
+        [
+          {
+            "id": "pilares",
+            "nombre": "Pilares",
+            "def": "Por qué esto y no la alternativa: lo difícil de copiar.",
+            "archivo": "02-pilares.md"
+          },
+          {
+            "id": "boundaries",
+            "nombre": "Boundaries",
+            "def": "Lo que el producto no es. Lo que lo contradice va a Won't.",
+            "archivo": "03-boundaries.md"
+          }
+        ],
+        [
+          {
+            "id": "nsm",
+            "nombre": "North Star",
+            "def": "El valor que recibe el usuario (valor realizado), no actividad ni ingresos.",
+            "archivo": "04-north-star.md"
+          }
+        ],
+        [
+          {
+            "id": "inputs",
+            "nombre": "Inputs",
+            "def": "Las 3 a 5 palancas que mueven la North Star: amplitud, profundidad, frecuencia, eficiencia.",
+            "archivo": "05-inputs.md"
+          }
+        ],
+        [
+          {
+            "id": "objetivo",
+            "nombre": "Objetivo (O)",
+            "def": "Qué queremos lograr este trimestre, en palabras.",
+            "archivo": "06-objetivo.md"
+          },
+          {
+            "id": "kr",
+            "nombre": "Key Results (KR)",
+            "def": "Cómo sabemos que se logró: de X a Y. No son tareas.",
+            "archivo": "07-key-results.md"
+          },
+          {
+            "id": "kpi",
+            "nombre": "KPI / guardias",
+            "def": "La salud que no se puede romper mientras avanzamos.",
+            "archivo": "08-kpi-guardias.md"
+          }
+        ]
+      ],
+      "carpeta": "M4-Estrategia"
+    },
+    {
+      "id": "m5",
+      "nombre": "M5 · Priorización",
+      "pregunta": "¿Qué va primero?",
+      "entrega": "Must y su orden",
+      "niveles": [
+        [
+          {
+            "id": "piezas",
+            "nombre": "Piezas candidatas",
+            "def": "Todo lo que podría tener: spec, maqueta, ideas.",
+            "archivo": "01-piezas.md"
+          }
+        ],
+        [
+          {
+            "id": "moscow",
+            "nombre": "MoSCoW / RICE",
+            "def": "Must, Should, Could, Won't. Cada pieza cuelga de un KR o no entra.",
+            "archivo": "02-moscow.md"
+          }
+        ],
+        [
+          {
+            "id": "must",
+            "nombre": "Must (≤ 60 %)",
+            "def": "Lo mínimo que mueve los KR: el MVP.",
+            "archivo": "03-must.md"
+          }
+        ],
+        [
+          {
+            "id": "roadmap",
+            "nombre": "Roadmap",
+            "def": "Now, Next, Later. Sin fechas exactas; con hitos y dependencias.",
+            "archivo": "04-roadmap.md"
+          }
+        ],
+        [
+          {
+            "id": "backlog",
+            "nombre": "Backlog refinado",
+            "def": "Historias que cumplen la Definition of Ready, divididas y ordenadas.",
+            "archivo": "05-backlog.md"
+          },
+          {
+            "id": "dependencias",
+            "nombre": "Dependencias",
+            "def": "De código, datos, terceros y cliente: qué bloquea qué.",
+            "archivo": "06-dependencias.md"
+          },
+          {
+            "id": "estimacion",
+            "nombre": "Estimación",
+            "def": "La pone quien construye: días o story points.",
+            "archivo": "07-estimacion.md"
+          }
+        ]
+      ],
+      "carpeta": "M5-Priorizacion"
+    },
+    {
+      "id": "m6",
+      "nombre": "M6 · Definición",
+      "pregunta": "¿Qué se construye exactamente?",
+      "entrega": "La spec para construir",
+      "niveles": [
+        [
+          {
+            "id": "contexto",
+            "nombre": "PRD: contexto",
+            "def": "Problema con números, usuario, OKR y North Star.",
+            "archivo": "01-prd-contexto.md"
+          }
+        ],
+        [
+          {
+            "id": "alcance",
+            "nombre": "Alcance",
+            "def": "Qué entra (los Must).",
+            "archivo": "02-alcance.md"
+          },
+          {
+            "id": "fuera",
+            "nombre": "Fuera de alcance",
+            "def": "Qué no entra, explícito, para que nadie lo dé por hecho.",
+            "archivo": "03-fuera-de-alcance.md"
+          }
+        ],
+        [
+          {
+            "id": "stories",
+            "nombre": "User stories",
+            "def": "Como [rol], quiero [acción], para [beneficio]. INVEST.",
+            "archivo": "04-user-stories.md"
+          },
+          {
+            "id": "gherkin",
+            "nombre": "Criterios Gherkin",
+            "def": "Dado / Cuando / Entonces, con casos borde.",
+            "archivo": "05-criterios-gherkin.md"
+          }
+        ],
+        [
+          {
+            "id": "nfr",
+            "nombre": "Requisitos no funcionales",
+            "def": "Rendimiento, seguridad, privacidad y límites, medibles.",
+            "archivo": "06-requisitos-no-funcionales.md"
+          },
+          {
+            "id": "blueprint",
+            "nombre": "Blueprint",
+            "def": "El flujo con sus estados de carga, vacío y error.",
+            "archivo": "07-blueprint.md"
+          }
+        ],
+        [
+          {
+            "id": "abiertas",
+            "nombre": "Preguntas abiertas",
+            "def": "Quién responde y si bloquean. Incluye la pregunta de oro: ¿falta algún dato?",
+            "archivo": "08-preguntas-abiertas.md"
+          }
+        ]
+      ],
+      "carpeta": "M6-Definicion"
+    },
+    {
+      "id": "m7",
+      "nombre": "M7 · Métricas",
+      "pregunta": "¿Funciona? ¿Dónde se pierde la gente?",
+      "entrega": "Qué evento mide cada paso",
+      "niveles": [
+        [
+          {
+            "id": "aarrr",
+            "nombre": "AARRR",
+            "def": "Adquisición, activación, retención, revenue y referidos.",
+            "archivo": "01-aarrr.md"
+          }
+        ],
+        [
+          {
+            "id": "funnel",
+            "nombre": "Funnel del producto",
+            "def": "Los pasos propios, con conversión relativa entre cada uno.",
+            "archivo": "02-funnel.md"
+          }
+        ],
+        [
+          {
+            "id": "eventos",
+            "nombre": "Evento por paso",
+            "def": "Qué se registra y dónde se ve. Si no se registra, el paso no existe.",
+            "archivo": "03-eventos.md"
+          }
+        ],
+        [
+          {
+            "id": "friccion",
+            "nombre": "Cuello de botella",
+            "def": "La mayor caída relativa. Causa: interacción, cognición o valor.",
+            "archivo": "04-cuello-de-botella.md"
+          },
+          {
+            "id": "loops",
+            "nombre": "Loops / adquisición",
+            "def": "Cómo el uso trae más uso. Canales para llegar.",
+            "archivo": "05-loops-adquisicion.md"
+          }
+        ]
+      ],
+      "carpeta": "M7-Metricas"
+    },
+    {
+      "id": "m8",
+      "nombre": "M8 · Comunicación",
+      "pregunta": "¿Cómo lo hacemos pasar?",
+      "entrega": "La propuesta y el sí",
+      "niveles": [
+        [
+          {
+            "id": "historia",
+            "nombre": "Storytelling",
+            "def": "El problema con números contado como historia, sin jerga.",
+            "archivo": "01-storytelling.md"
+          }
+        ],
+        [
+          {
+            "id": "propuesta",
+            "nombre": "Propuesta",
+            "def": "Qué se construye, qué no y el plan Now/Next/Later.",
+            "archivo": "02-propuesta.md"
+          }
+        ],
+        [
+          {
+            "id": "pedido_cliente",
+            "nombre": "Pedido al cliente",
+            "def": "Las decisiones, los datos y el tiempo que hacen falta.",
+            "archivo": "03-pedido-al-cliente.md"
+          }
+        ],
+        [
+          {
+            "id": "negociacion",
+            "nombre": "Negociación y expectativas",
+            "def": "Liderar por influencia: acordar alcance y tiempos sin autoridad formal.",
+            "archivo": "04-negociacion.md"
+          }
+        ]
+      ],
+      "carpeta": "M8-Comunicacion"
+    }
+  ]
+}
