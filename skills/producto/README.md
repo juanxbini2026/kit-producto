@@ -51,6 +51,8 @@ Outcome → 1 Definición y actores → 2 Problema y oportunidad → 3 Validaci�
 | 7. Métricas | M7 | El embudo AARRR, con el evento que mide cada paso |
 | 8. Propuesta al cliente | M8 | Lo que se le presenta y lo que se le pide |
 
+El outcome se define primero, pero su archivo vive en el M3 (`M3-Validacion/01-outcome.md`), que es el módulo del que sale: en el mapa aparece ahí.
+
 Se puede volver atrás, y "no construir" es un resultado válido.
 
 ## Dónde vive cada producto
@@ -98,7 +100,7 @@ El mapa se publica como Artifact, siempre en la misma URL. Primer caso: [Mapa de
 3. **Una decisión por mensaje.** Cierra con una sola pregunta y su recomendación. No pasa a la etapa siguiente sin tu "aprobado".
 4. **Todo queda escrito** en el documento de producto: el estado de cada etapa y la bitácora con fechas.
 5. **Lo que aparece en el camino** (un bug, una fricción) se anota, y vos decidís si se arregla ahora o se guarda.
-6. **Los módulos que todavía no cursaste** (según `curso/cronograma.md`) los explica más y te sugiere qué leer.
+6. **Los módulos que todavía no cursaste** (según `curso/cronograma.md`, si la carpeta del curso está en la máquina) los explica más y te sugiere qué leer. Sin la carpeta del curso, la skill funciona igual con `references/etapas.md`.
 7. **Si le pedís un visual** ("mostrame cómo avanzamos", "un mapa de lo definido"), arma el mapa del producto o la tabla de avance por etapa.
 
 ## Commits y remoto
@@ -124,7 +126,7 @@ Solo lee: no toca los documentos.
 2. **Roadmap** con hitos y lo que bloquea cada cosa.
 3. **Etapas 7 y 8.**
 4. **CSV para Jira.** Lo importás vos con el asistente de importación; los pasos están en `references/jira.md`.
-5. **Construir** con las skills del proyecto (en Turnos 2.0: `nueva-feature` y después `implementar-feature`).
+5. **Construir** con las skills de desarrollo del proyecto, si las tiene (por ejemplo, en Turnos 2.0: `nueva-feature` y después `implementar-feature`).
 
 ## Lo que no hace
 

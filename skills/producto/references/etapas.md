@@ -3,7 +3,7 @@
 Una sección por etapa. Leé solo la que está en curso.
 
 Cada etapa trae:
-- **Módulo:** de dónde sale en el curso. El texto completo está en `C:\Users\Usuario\Desktop\CoderHouse\Product Manager\curso\teoria\`.
+- **Módulo:** de dónde sale en el curso. Si la carpeta del curso existe en esta máquina (`C:\Users\Usuario\Desktop\CoderHouse\Product Manager\`), el texto completo está en su `curso\teoria\`. Si no existe, alcanza con lo que dice este archivo.
 - **Entrada:** qué necesita de la etapa anterior.
 - **Preguntas y framework.**
 - **Artefacto.**
@@ -39,6 +39,8 @@ Cada etapa trae:
 - **Negocio:** el resultado final, que se mira al lado.
 
 Sumale **guardias**: lo que no se puede romper mientras se mueve el outcome (costo, salud, no regalar de más).
+
+**Dónde se guarda:** en `M3-Validacion/01-outcome.md`. Se define antes que el M1, pero en el mapa queda en el M3, que es el módulo del que sale.
 
 **Gate:** un outcome con número y cómo se mide · guardias · elegido por Juan.
 
@@ -187,7 +189,7 @@ Hay tres "juegos" que ayudan a elegir la North Star: atención, transacción y p
 
 Hacé la **pregunta de oro**: ¿hay algún punto donde el sistema necesite un dato que no tenemos?
 
-**Artefacto:** `<slug>-prd.md` al lado del documento de producto. Si hay una spec vieja, queda como referencia y el PRD manda.
+**Artefacto:** el PRD son los archivos de `M6-Definicion/`, uno por bloque: contexto, alcance, fuera de alcance, user stories, criterios Gherkin, requisitos no funcionales, blueprint y preguntas abiertas (`references/estructura.json`). No se arma un `-prd.md` aparte. Si hay una spec vieja, queda como referencia y el PRD manda.
 
 **Gate:** cada Must con su historia y sus criterios · 3 o más requisitos no funcionales medibles · blueprint con 2 errores y 1 estado de vacío o carga · aprobado por Juan.
 

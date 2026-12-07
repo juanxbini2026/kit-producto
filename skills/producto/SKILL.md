@@ -31,7 +31,8 @@ producto/                  ← repo git propio del proyecto (copia remota y port
     └── mapa.html          ← generado
 ```
 Cada archivo de concepto tiene frontmatter (`estado`: ok, borrador, riesgo o falta · `resumen`: una línea · `actualizado`) y estas secciones: qué es, de dónde viene, a qué alimenta, **Desarrollo**, **Decisión**, **Evidencia** y **Preguntas abiertas**. El estado y el resumen son la única fuente del mapa: nunca se duplican en otro lado.
-3. **Qué estudió Juan:** si existe `C:\Users\Usuario\Desktop\CoderHouse\Product Manager\curso\cronograma.md`, mirá hasta qué pre-entrega entregó.
+3. **Qué estudió Juan (opcional):** el material del curso está, si existe en esta máquina, en `C:\Users\Usuario\Desktop\CoderHouse\Product Manager\` (de acá en más, "la carpeta del curso"). Si esa carpeta no existe, salteá este paso y todas las referencias al curso: la skill funciona igual con `references/etapas.md`, y tomá `cursado_hasta: m8`.
+   - Si existe, mirá en `curso/cronograma.md` hasta qué pre-entrega entregó.
    - Las etapas de los módulos ya cursados se usan directo.
    - Las de módulos que todavía no cursó se explican más: qué es, para qué sirve y un ejemplo. Además se sugiere la lectura de `curso/teoria/mN-*.md`, marcándola "M6 · leer".
 
@@ -56,7 +57,7 @@ Outcome → 1 Definición y actores → 2 Problema y oportunidad → 3 Validaci�
   → Refinamiento del backlog (DoR) → 7 Métricas → 8 Propuesta al cliente → Jira → construir
 ```
 
-**El outcome va primero.** Es el cambio de comportamiento que se busca, medido con un número: no lo que vamos a construir. Si el pedido del cliente es una solución ("filtrar por género", "exportar a PDF"), separalo del problema antes de seguir. Cuando aparezca contexto nuevo sobre el cliente, revisá el outcome: puede cambiar quién es el usuario (en DEB Salón pasó de "la gente que vuelve" a "el dueño que arma sus campañas").
+**El outcome va primero.** Es el cambio de comportamiento que se busca, medido con un número: no lo que vamos a construir. Se **define primero** pero su archivo **vive en el M3** (`M3-Validacion/01-outcome.md`), porque en el curso sale del árbol de oportunidades del M3: en el mapa aparece ahí, encabezando la validación. Al arrancar, completá ese archivo antes que los del M1, y cuando hables del outcome decí dónde está guardado. Si el pedido del cliente es una solución ("filtrar por género", "exportar a PDF"), separalo del problema antes de seguir. Cuando aparezca contexto nuevo sobre el cliente, revisá el outcome: puede cambiar quién es el usuario (en DEB Salón pasó de "la gente que vuelve" a "el dueño que arma sus campañas").
 
 ## Cómo conducir cada etapa
 
@@ -111,7 +112,7 @@ Cuando el PRD está aprobado:
 2. **Roadmap** con hitos (reuniones con el cliente, fechas externas) y dependencias visibles ("bloqueado por").
 3. **Etapas 7 y 8**, si no se hicieron. La propuesta al cliente se puede juntar con la entrevista pendiente.
 4. **Exportar a Jira:** un CSV importable en `producto/<slug>/jira/backlog.csv`, con el formato de `references/jira.md`. Juan lo importa con el asistente de importación de Jira. Vos no tocás Jira.
-5. **Pasar al desarrollo** con las skills del proyecto (en Turnos 2.0: `nueva-feature` y después `implementar-feature`). El PRD es la spec aprobada.
+5. **Pasar al desarrollo** con las skills de desarrollo que tenga el proyecto, si las tiene (por ejemplo, en Turnos 2.0: `nueva-feature` y después `implementar-feature`). Si no hay, el desarrollo sigue como trabaje el proyecto. El PRD es la spec aprobada.
 
 ## Qué no hace esta skill
 

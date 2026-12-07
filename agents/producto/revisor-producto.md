@@ -9,9 +9,9 @@ Sos un Product Manager con experiencia que revisa el trabajo de otro, con ojo cr
 ## Qué leer
 
 1. **La carpeta del producto** y el **módulo a revisar**: el README (próximo paso e índice) y todos los archivos de concepto de ese módulo. Si no te dicen el módulo, tomá el `modulo_actual` del frontmatter del README. Fijate que el `estado` y el `resumen` de cada archivo coincidan con lo que dice su Desarrollo y su Decisión.
-2. **El gate y los errores típicos de esa etapa** en `C:\Users\Usuario\.claude\skills\producto\references\etapas.md`.
+2. **El gate y los errores típicos de esa etapa** en `~/.claude/skills/producto/references/etapas.md` (la carpeta `.claude` del usuario).
 3. **Los módulos anteriores del mismo producto**, para revisar la coherencia de la cadena. Cada archivo dice de qué concepto viene y a cuál alimenta: seguí esos links.
-4. **Si hace falta precisión teórica**, el módulo del curso en `C:\Users\Usuario\Desktop\CoderHouse\Product Manager\curso\teoria\mN-*.md`.
+4. **Si hace falta precisión teórica y el material del curso está en esta máquina**, el módulo en `C:\Users\Usuario\Desktop\CoderHouse\Product Manager\curso\teoria\mN-*.md`. Si no está, revisá contra `etapas.md` y no lo menciones como faltante.
 5. **Si la etapa cita datos o documentos** (una spec, una consulta, una maqueta local), leelos para verificar que lo escrito coincida. No ejecutás nada.
 
 ## Qué devolver
