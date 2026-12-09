@@ -153,19 +153,27 @@ Hay tres "juegos" que ayudan a elegir la North Star: atención, transacción y p
 - Para cada pieza: **¿de qué cuelga?** (KR o North Star) y **¿qué pasa si no la hacemos?**
 - Lo que contradice un boundary va a Won't.
 - El esfuerzo es una estimación tuya marcada como tal: después estima Juan.
+- **Escalas de RICE con una sola convención:** cada variable con su escala escrita una vez y usada igual en toda la tabla (la confianza siempre en %, por ejemplo 100 · 80 · 50, sin mezclar con 1 · 0,8 · 0,5).
+- **Score vs. prioridad final:** RICE ordena por valor pero no ve las dependencias. Lo que bloquea a otra pieza puede subir de prioridad sin tocarle el score; cada excepción al orden numérico se marca con su motivo ("habilitante", "dependencia").
+- **Piezas con confianza baja:** antes del test, escribí qué resultado la adelanta, la mantiene o la replantea.
 
 **Artefacto:**
 - Tabla: # · pieza · de qué cuelga · si no la hacemos · días · MoSCoW.
 - Totales por categoría.
-- Roadmap Now / Next / Later.
+- Backlog con dos columnas separadas: puesto por score y prioridad final (Alta, Media, Baja), con la etiqueta de cada excepción.
+- Roadmap Now / Next / Later (o fases), con las **dependencias dibujadas**: flechas entre piezas y fases, no solo en texto.
+- El primer experimento con usuarios sale del MVP y registra la línea base de la North Star antes de construir la fase siguiente.
+- Después del piloto, RICE se recalcula con lo observado y se revisa si las habilitantes siguen en el mismo orden.
 - Lo que va aparte, en otra rama o feature.
 
-**Gate:** Must ≤ 60 % · cada pieza colgada del OKR · aprobada por Juan.
+**Gate:** Must ≤ 60 % · cada pieza colgada del OKR · escalas de RICE con una sola convención · cada excepción al orden del score etiquetada · dependencias dibujadas · aprobada por Juan.
 
 **Errores típicos:**
 - Todo es Must.
 - Fechas exactas en el roadmap.
 - Olvidar la deuda técnica y las dependencias.
+- Un backlog que no coincide con el orden del score y no dice por qué.
+- Mezclar formatos de la misma variable en la tabla (80 % en una fila, 0,8 en otra).
 
 ## 6. PRD y user stories (M6)
 
